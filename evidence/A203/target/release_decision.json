@@ -1,0 +1,10 @@
+{
+  "approved_at": "2026-12-15T09:45:50Z",
+  "approved_by": "yiwentan2024",
+  "artifact_id": "ART-1f0f06f2791f",
+  "change_ids": [
+    "PR-#64"
+  ],
+  "decision_id": "DEC-A203-TARGET",
+  "episode_id": "release/A203-target"
+}
